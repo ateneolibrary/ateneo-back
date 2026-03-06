@@ -11,6 +11,7 @@
     <groupId>com.ateneo</groupId>
     <artifactId>ateneo-back-web</artifactId>
     <version>0.0.1-SNAPSHOT</version>
+    <packaging>pom</packaging>
     <name>ateneo-back-web</name>
     <description>ateneo-back-web</description>
     <url/>
@@ -20,6 +21,11 @@
     <developers>
         <developer/>
     </developers>
+    <modules>
+        <module>driven</module>
+        <module>driving</module>
+        <module>application</module>
+    </modules>
     <scm>
         <connection/>
         <developerConnection/>
